@@ -1,0 +1,146 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`App > matches snapshot 1`] = `
+<div>
+  <div
+    class="h-screen min-h-fit"
+  >
+    <nav
+      class="bg-linear-to-r from-black via-gray-800 via-60% to-[#CCFF00] text-white px-6 py-4 shadow-xl absolute w-full"
+    >
+      <div
+        class="flex items-center justify-between mx-auto h-8"
+      >
+        <a
+          class="flex text-3xl font-bold tracking-wide text-gray-100"
+          data-discover="true"
+          href="/"
+        >
+          <div
+            class="hidden lg:block"
+          >
+            Autumdata
+          </div>
+          <div
+            class="hidden lg:block"
+          >
+            : 
+          </div>
+          <div
+            class="text-2xl lg:hidden"
+          >
+            AI Document RAG System
+          </div>
+          <div
+            class="hidden lg:block text-3xl ml-2"
+          >
+            AI Document RAG System
+          </div>
+        </a>
+        <div
+          class="flex items-center gap-4"
+        />
+      </div>
+    </nav>
+    <div
+      class="pt-16 h-full"
+    >
+      <section
+        aria-atomic="false"
+        aria-label="Notifications alt+T"
+        aria-live="polite"
+        aria-relevant="additions text"
+        tabindex="-1"
+      />
+      <div
+        class="min-h-full bg-linear-to-br from-gray-800 to-black flex flex-col lg:flex-row lg:justify-around items-center px-6"
+      >
+        <section
+          class="flex flex-col justify-center text-white"
+        >
+          <div
+            class="max-w-xl flex flex-col items-center text-center"
+          >
+            <span
+              class="relative inline-block text-7xl mb-3 font-bold leading-tight"
+            >
+              <span
+                class="sr-only"
+              >
+                Autumdata
+              </span>
+              <span
+                aria-hidden="true"
+                class="animate-aurora relative bg-size-[200%_auto] bg-clip-text text-transparent"
+                style="background-image: linear-gradient(135deg, rgb(81, 255, 0), rgb(204, 255, 0), rgb(255, 247, 0), rgb(255, 140, 0), rgb(255, 0, 0), rgb(81, 255, 0)); background-clip: text; -webkit-text-fill-color: transparent; animation-duration: 10s;"
+              >
+                Autumdata
+              </span>
+            </span>
+            <div
+              class="flex items-center gap-2 px-4 py-1 mb-8 rounded-full border border-white/20 bg-gray-700 text-[#CCFF00] tracking-widest text-xs font-semibold"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-sparkles"
+                fill="none"
+                height="14"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="14"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+                />
+                <path
+                  d="M20 2v4"
+                />
+                <path
+                  d="M22 4h-4"
+                />
+                <circle
+                  cx="4"
+                  cy="20"
+                  r="2"
+                />
+              </svg>
+              AI-POWERED KNOWLEDGE
+            </div>
+            <p
+              class="lg:text-lg text-white/90 lg:mb-6"
+            >
+              Turn your documents into a searchable AI knowledge hub. Upload files, extract insights automatically, and chat with your data to get precise answers in seconds.
+            </p>
+            <ul
+              class="hidden lg:block space-y-4 text-white/90 text-left"
+            >
+              <li>
+                • Works with text, PDF, Word, Excel, PowerPoint, and images (OCR)
+              </li>
+              <li>
+                • Smart extraction, chunking, embeddings, and semantic retrieval
+              </li>
+              <li>
+                • Instant AI answers grounded in your own documents
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section
+          class="flex items-center mt-6 lg:mt-0"
+        >
+          <div
+            class="text-white/70 text-sm animate-pulse"
+          >
+            Loading authentication…
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</div>
+`;

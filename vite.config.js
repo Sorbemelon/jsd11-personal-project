@@ -30,5 +30,11 @@ export default defineConfig({
     // silence warning but still optimize
     chunkSizeWarningLimit: 500,
   },
+  
+  test: {
+    globals: true,
+    environment: 'jsdom',
+    setupFiles: './src/setupTests.js',
+  },
 })
 
